@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-12-02T22:55:03.893630+00:00",
+  "updated": "2026-12-15T12:02:44.057802+00:00",
   "sites": {
     "aivoxio": {
       "domain": "aivoxio.com",
@@ -11,9 +11,9 @@
         "matched": 0,
         "contact_found": 0,
         "no_contact": 13,
-        "scored": 15,
-        "qualified": 4,
-        "drafts_pending_approval": 2,
+        "scored": 16,
+        "qualified": 5,
+        "drafts_pending_approval": 3,
         "approved": 0,
         "sent": 0,
         "live": 0
@@ -172,6 +172,20 @@
           "status": "draft_pending_approval",
           "subject": "Broken link on magicbox.tools",
           "body_preview": "Hi there,\n\nI came across your page (https://magicbox.tools/ai/vapi-ai) and found it genuinely useful.\n\nWhile reading, I noticed this link appears to be broken:\nhttps://deepgram.partnerlinks.io/ps3mjcc..."
+        },
+        {
+          "id": "aivoxio_eaeb61cb9675",
+          "source_page": "https://www.uneed.best/best-products-by-tag/personal-assistant",
+          "source_domain": "uneed.best",
+          "broken_url": "https://x.com/memsync_ai",
+          "replacement_url": "https://aivoxio.com/ai-receptionist",
+          "replacement_label": "AI receptionist alternatives",
+          "contact_name": "",
+          "contact_email": "contact@uneed.best",
+          "score": 2.13,
+          "status": "draft_pending_approval",
+          "subject": "Broken link on your page: The 10 Best AI Personal Assistants in 2026",
+          "body_preview": "Hi there,\n\nI came across your post 'The 10 Best AI Personal Assistants in 2026' and found it genuinely useful.\n\nWhile reading, I noticed this link appears to be broken:\nhttps://x.com/memsync_ai\n\nI run..."
         }
       ],
       "live_wins": []
@@ -184,7 +198,7 @@
         "scanned": 0,
         "matched": 0,
         "contact_found": 0,
-        "no_contact": 16,
+        "no_contact": 17,
         "scored": 4,
         "qualified": 0,
         "drafts_pending_approval": 0,
@@ -218,7 +232,7 @@
         "scanned": 0,
         "matched": 0,
         "contact_found": 0,
-        "no_contact": 18,
+        "no_contact": 19,
         "scored": 9,
         "qualified": 1,
         "drafts_pending_approval": 1,
